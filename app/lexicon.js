@@ -875,3 +875,30 @@ return {
   "హోటల్లో": L("in a hotel", ["hotel"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "కేఫ్కి": { en: "to the café", match: ["the café"] },
+  "వెళ్ళు": { en: "go!", match: ["go"] },
+  "ప్లీజ్": { en: "please", match: ["please"] },
+  "మనకి": { en: "to us (we need)", match: [] },
+  "బ్రెడ్": { en: "bread", match: ["bread"] },
+  "గుడ్లు": { en: "eggs", match: ["eggs"] },
+  "కొనకు": { en: "don't buy", match: ["don't buy"] },
+  "ఇక్కడికి": { en: "to here", match: ["here"] },
+  "మ్యూజియంకి": { en: "to the museum", match: ["the museum"] },
+  "బంగారం": { en: "gold; darling, dear", match: ["dear"] },
+  "వచ్చిందని": { en: "that it came (that you have it)", match: [] },
+  "తాగు": { en: "drink!", match: ["drink"] },
+  "నిద్రపో": { en: "sleep!", match: ["sleep"] },
+  "పనికి": { en: "to work", match: ["work"] },
+  "వెళ్ళకు": { en: "don't go", match: ["don't go"] },
+  "కోలుకో": { en: "get better!", match: ["get"] },
+  "రాధ": { en: "Radha (a name)", match: ["radha"] },
+  "వెళ్ళింది": { en: "(she) went", match: ["went"] },
+  "అంది": { en: "(she) said", match: ["said"] },
+  "ఆమెకి": { en: "to her", match: [] },
+  "ఒకతను": { en: "a man, someone", match: ["a man"] },
+  "అన్నాడు": { en: "(he) said", match: ["said"] },
+  "పర్సా": { en: "a purse? (a wallet?)", match: [] },
+});

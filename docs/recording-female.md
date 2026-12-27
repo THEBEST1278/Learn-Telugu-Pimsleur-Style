@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 867 recorded so far.
+For a woman: these are the forms a woman says. 0 of 899 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1057,3 +1057,40 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `c08c8f011c` | పొల్లు | pollu | name of ్ (letter) |  |
 | `3d7ac38bac` | బస్ | bas | example for ్: a bus |  |
 | `705c0025f4` | ఋ | ru | name of ృ (letter) |  |
+
+## Short texts
+
+| File name | Telugu | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `566f1d9229` | తెరిచి ఉంది | terichi undi | Signs in town: Open |  |
+| `c512bae6f3` | ఈ రోజు మూసేశారు | ī rōju mūsēshāru | Signs in town: Closed today |  |
+| `f68c70ed08` | బయటికి దారి | bayaTiki dāri | Signs in town: Exit |  |
+| `c3a342081c` | బాత్రూమ్ | bātrūm | Signs in town: Toilet |  |
+| `911548c9dc` | మెడికల్ షాపు | meDikal shāpu | Signs in town: Pharmacy |  |
+| `c005023bec` | నమస్కారం! నా పేరు లత. | namaskāram! nā pēru lata. | Latha introduces herself: Hello! My name is Latha. |  |
+| `ad3b643e6c` | నేను హైదరాబాదులో ఉంటాను. | nēnu haidarābādulō uNTānu. | Latha introduces herself: I live in Hyderabad. |  |
+| `9445e5f1a0` | నా వయసు ముప్పై, నేను టీచర్ని. | nā vayasu muppai, nēnu Tīcharni. | Latha introduces herself: I'm thirty, and I'm a teacher. |  |
+| `a150cca885` | నాకు పెళ్ళయింది, ఇద్దరు పిల్లలు ఉన్నారు. | nāku peLLayindi, iddaru pillalu unnāru. | Latha introduces herself: I'm married and I have two children. |  |
+| `590a4fc783` | మార్కెట్కి వెళ్ళు, ప్లీజ్. | mārkeTki veLLu, plīj. | A shopping list: Please go to the market. |  |
+| `1a717ea3e7` | మనకి బ్రెడ్, పాలు, గుడ్లు కావాలి. | manaki breD, pālu, guDlu kāvāli. | A shopping list: We need bread, milk and eggs. |  |
+| `095a603d30` | ఒక కిలో టమాటాలు కూడా కావాలి. | oka kilō TamāTālu kūDā kāvāli. | A shopping list: And a kilo of tomatoes. |  |
+| `16965b0d9f` | చేప కొనకు, చాలా ఖరీదు. | chēpa konaku, chālā kharīdu. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `e246d19a4b` | థాంక్స్! సాయంత్రం కలుద్దాం. | thānks! sāyantram kaluddām. | A shopping list: Thank you! See you this evening. |  |
+| `9de08f0ff8` | నమస్కారం! నేను ఇప్పుడు విజయవాడలో ఉన్నాను. | namaskāram! nēnu ippuDu vijayavāDalō unnānu. | A message from Vijayawada: Hi! I'm in Vijayawada now. |  |
+| `dc7b4bfee8` | ఇక్కడికి రావడం ఇదే మొదటిసారి, చాలా అందంగా ఉంది. | ikkaDiki rāvaDam idē modaTisāri, chālā andangā undi. | A message from Vijayawada: This is my first time here, and it's very beautiful. |  |
+| `c512626497` | నిన్న నేను మ్యూజియంకి వెళ్ళాను. | ninna nēnu myūjiyanki veLLānu. | A message from Vijayawada: Yesterday I went to the museum. |  |
+| `17ad49dd79` | భోజనం చాలా బాగుంది, చవక కూడా. | bhōjanam chālā bāgundi, chavaka kūDā. | A message from Vijayawada: The food is very good, and it's cheap. |  |
+| `00a0e2b93d` | రేపు వాన పడుతుంది, అందుకే నేను హోటల్లో ఉంటాను. | rēpu vāna paDutundi, andukē nēnu hōTallō uNTānu. | A message from Vijayawada: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `672f2cf69b` | నిన్ను మిస్ అవుతున్నాను! | ninnu mis avutunnānu! | A message from Vijayawada: I miss you! |  |
+| `4d30899a6f` | నమస్కారం బంగారం! ఈ రోజు ఎలా ఉన్నావు? | namaskāram bangāram! ī rōju elā unnāvu? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `6bd7a640f5` | నీకు జ్వరం వచ్చిందని అమ్మ చెప్పింది. | nīku jvaram vacchindani amma cheppindi. | A message from Grandma: Your mum says you have a fever. |  |
+| `1cba7f7a2d` | టీ తాగు, బాగా నిద్రపో. | Tī tāgu, bāgā nidrapō. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `e7849822d8` | రేపు పనికి వెళ్ళకు. | rēpu paniki veLLaku. | A message from Grandma: Don't go to work tomorrow. |  |
+| `1a306d7041` | నీ కోసం ప్రార్థన చేస్తాను. | nī kōsam prārthana chēstānu. | A message from Grandma: I'm praying for you. |  |
+| `ad077d634c` | త్వరగా కోలుకో! దేవుడు నిన్ను దీవించాలి! | tvaragā kōlukō! dēvuDu ninnu dīvinchāli! | A message from Grandma: Get well soon. God bless you! |  |
+| `64168475b0` | ఒక రోజు రాధ మార్కెట్కి వెళ్ళింది. | oka rōju rādha mārkeTki veLLindi. | The lost wallet: One day Radha went to the market. |  |
+| `feace69d5a` | హఠాత్తుగా ఆమె అంది: "నా పర్సు ఎక్కడ ఉంది?" | haThāttugā āme andi: "nā parsu ekkaDa undi?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `d717b7b9e5` | ఆమెకి చాలా కంగారుగా ఉంది. | āmeki chālā kangārugā undi. | The lost wallet: She was very worried. |  |
+| `a23854347f` | ఒకతను అన్నాడు: "ఇది మీ పర్సా?" | okatanu annāDu: "idi mī parsā?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `4d58415187` | "అవును! థాంక్స్!" అంది రాధ. | "avunu! thānks!" andi rādha. | The lost wallet: “Yes! Thank you!” said Radha. |  |
+| `fcbc8ecb42` | చివరికి ఆమెకి సంతోషంగా ఉంది. "దేవుడికి కృతజ్ఞతలు!" | chivariki āmeki santōshangā undi. "dēvuDiki krutajnyatalu!" | The lost wallet: In the end she was happy. “Thank God!” |  |

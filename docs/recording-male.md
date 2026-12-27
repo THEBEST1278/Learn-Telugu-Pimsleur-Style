@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 867 recorded so far.
+For a man: these are the forms a man says. 0 of 883 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1057,3 +1057,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `c08c8f011c` | పొల్లు | pollu | name of ్ (letter) |  |
 | `3d7ac38bac` | బస్ | bas | example for ్: a bus |  |
 | `705c0025f4` | ఋ | ru | name of ృ (letter) |  |
+
+## Short texts
+
+| File name | Telugu | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `566f1d9229` | తెరిచి ఉంది | terichi undi | Signs in town: Open |  |
+| `c512bae6f3` | ఈ రోజు మూసేశారు | ī rōju mūsēshāru | Signs in town: Closed today |  |
+| `f68c70ed08` | బయటికి దారి | bayaTiki dāri | Signs in town: Exit |  |
+| `c3a342081c` | బాత్రూమ్ | bātrūm | Signs in town: Toilet |  |
+| `911548c9dc` | మెడికల్ షాపు | meDikal shāpu | Signs in town: Pharmacy |  |
+| `101500783b` | నమస్కారం! సారీ, లేటయింది. | namaskāram! sārī, lēTayindi. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `111373763d` | వాన బాగా పడుతోంది. | vāna bāgā paDutōndi. | A friend who's late: It's raining a lot. |  |
+| `28ead0513a` | నేను బస్సులో ఉన్నాను. | nēnu bassulō unnānu. | A friend who's late: I'm on the bus. |  |
+| `496b75c857` | పది నిమిషాల్లో కేఫ్కి వస్తాను. | padi nimishāllō kēfki vastānu. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `3b3d5d7c3c` | నాకు చాలా ఆకలేస్తోంది! తర్వాత కలుద్దాం! | nāku chālā ākalēstōndi! tarvāta kaluddām! | A friend who's late: I'm very hungry! See you soon! |  |
+| `64168475b0` | ఒక రోజు రాధ మార్కెట్కి వెళ్ళింది. | oka rōju rādha mārkeTki veLLindi. | The lost wallet: One day Radha went to the market. |  |
+| `feace69d5a` | హఠాత్తుగా ఆమె అంది: "నా పర్సు ఎక్కడ ఉంది?" | haThāttugā āme andi: "nā parsu ekkaDa undi?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `d717b7b9e5` | ఆమెకి చాలా కంగారుగా ఉంది. | āmeki chālā kangārugā undi. | The lost wallet: She was very worried. |  |
+| `a23854347f` | ఒకతను అన్నాడు: "ఇది మీ పర్సా?" | okatanu annāDu: "idi mī parsā?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `4d58415187` | "అవును! థాంక్స్!" అంది రాధ. | "avunu! thānks!" andi rādha. | The lost wallet: “Yes! Thank you!” said Radha. |  |
+| `fcbc8ecb42` | చివరికి ఆమెకి సంతోషంగా ఉంది. "దేవుడికి కృతజ్ఞతలు!" | chivariki āmeki santōshangā undi. "dēvuDiki krutajnyatalu!" | The lost wallet: In the end she was happy. “Thank God!” |  |
